@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 600px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      padding: 40px;
+      animation: slideUp 0.3s ease-out;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .title-description {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .main {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .main-email,
+    .main-pass {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: inherit;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    input::placeholder {
+      color: #999;
+    }
+
+    .vovan {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 5px;
+    }
+
+    .note {
+      display: flex;
+      flex-direction: row;
+      gap: 8px;
+      align-items: center;
+    }
+
+    input[type="checkbox"] {
+      cursor: pointer;
+      width: 16px;
+      height: 16px;
+      accent-color: #667eea;
+    }
+
+    .note p {
+      font-size: 14px;
+      color: #333;
+      margin: 0;
+    }
+
+    .foget a {
+      font-size: 14px;
+      color: #667eea;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .foget a:hover {
+      color: #764ba2;
+    }
+
+    .button {
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background-color: #0d6efd;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #0b5ed7;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    .vovan1 {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .vovan1 p {
+      font-size: 14px;
+      color: #666;
+      display: inline;
+    }
+
+    .vovan1 a {
+      font-size: 14px;
+      color: #667eea;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .vovan1 a:hover {
+      color: #764ba2;
+      text-decoration: underline;
+    }
+</style>
+  <body>
+    <div class="container">
+        <!--HEADER-->
+        <header class="header">
+            <h3 class="title">Đăng nhập</h3>
+            <p class="title-description">
+                Đăng nhập để sử dụng hệ thông e-learning
+            </p>
+        </header>
+
+        <!--MAIN-->
+        <main class="main">
+            <div class="main-email">
+            <label>Email</label>
+            <input type="text" placeholder="Nhập địa chỉ email">
+            </div>
+
+            <div class="main-pass">
+            <label>Mật khẩu</label>
+            <input type="password" placeholder="Nhập mật khẩu">
+            </div>
+
+            <div class="vovan">
+                <div class="note">
+                    <input type="checkbox" value="Ghi nhớ đăng nhập">
+                    <p>Ghi nhớ đăng nhập</p>
+                </div>
+
+                <div class="foget">
+                    <a href="link">Quên mật khẩu</a>
+                </div>
+            </div>
+
+            <div class="button">
+                <button class="btn">Đăng nhập</button>
+            </div>
+
+            <div class="vovan1">
+                <p>Chưa có tài khoản</p>
+                <a href="link">Đăng ký ngay</a>
+            </div>
+        </main>

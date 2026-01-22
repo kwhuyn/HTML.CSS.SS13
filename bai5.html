@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khóa Học Của Tôi</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f9fafb;
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 40px;
+      background-color: #fff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      width: auto;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      font-weight: 700;
+      color: #000;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .logo span:last-child {
+      color: #5652ea;
+    }
+
+    /* NAVBAR */
+    .list-links {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      flex: 1;
+      margin: 0 40px;
+    }
+
+    .list-links a {
+      text-decoration: none;
+      color: #48505b;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .list-links a:hover,
+    .list-links a.active {
+      color: #5652ea;
+    }
+
+    /* USER INFO */
+    .infor {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      min-width: fit-content;
+    }
+
+    .image {
+      border-radius: 50%;
+      overflow: hidden;
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      background-color: #e5e7eb;
+    }
+
+    .image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .name {
+      font-size: 14px;
+      font-weight: 500;
+      color: #333;
+      white-space: nowrap;
+    }
+
+    /* BANNER */
+    .banner {
+      position: relative;
+      width: 100%;
+    }
+
+    .banner-1 {
+      background: linear-gradient(135deg, #5652ea 0%, #7e67f2 100%);
+      width: 100%;
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comment-banner {
+      color: #fff;
+      text-align: center;
+      z-index: 2;
+    }
+
+    .comment-banner h2 {
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .comment-banner p {
+      font-size: 16px;
+      font-weight: 400;
+      opacity: 0.95;
+    }
+
+    /* MAIN CONTENT */
+    .main {
+      padding: 32px 40px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: row;
+      gap: 16px;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .all {
+      padding: 10px 20px;
+      background-color: #fff;
+      border-radius: 6px;
+      color: #48505b;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      border: 1px solid #e5e7eb;
+      transition: all 0.3s ease;
+    }
+
+    .all:hover {
+      background-color: #5652ea;
+      color: #fff;
+      border-color: #5652ea;
+      box-shadow: 0 4px 12px rgba(86, 82, 234, 0.2);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      header {
+        padding: 16px 20px;
+      }
+
+      .list-links {
+        gap: 30px;
+        margin: 0 20px;
+      }
+
+      .logo {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-wrap: wrap;
+        padding: 12px 16px;
+        gap: 12px;
+      }
+
+      .logo {
+        order: 1;
+        flex-basis: auto;
+        font-size: 14px;
+      }
+
+      .list-links {
+        order: 3;
+        width: 100%;
+        margin: 8px 0 0 0;
+        gap: 15px;
+        font-size: 12px;
+      }
+
+      .list-links a {
+        font-size: 12px;
+      }
+
+      .infor {
+        order: 2;
+        flex-basis: auto;
+        gap: 8px;
+      }
+
+      .image {
+        width: 32px;
+        height: 32px;
+      }
+
+      .name {
+        font-size: 12px;
+      }
+
+      .banner-1 {
+        height: 180px;
+      }
+
+      .comment-banner h2 {
+        font-size: 28px;
+        margin-bottom: 8px;
+      }
+
+      .comment-banner p {
+        font-size: 14px;
+      }
+
+      .main {
+        padding: 20px 16px;
+      }
+
+      .card {
+        gap: 8px;
+      }
+
+      .all {
+        padding: 8px 12px;
+        font-size: 12px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        padding: 10px 12px;
+      }
+
+      .logo {
+        font-size: 12px;
+      }
+
+      .list-links {
+        gap: 8px;
+        font-size: 11px;
+      }
+
+      .list-links a {
+        font-size: 11px;
+      }
+
+      .name {
+        display: none;
+      }
+
+      .banner-1 {
+        height: 150px;
+        padding: 20px;
+      }
+
+      .comment-banner h2 {
+        font-size: 20px;
+        margin-bottom: 6px;
+      }
+
+      .comment-banner p {
+        font-size: 12px;
+      }
+
+      .main {
+        padding: 16px 12px;
+      }
+
+      .card {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .all {
+        padding: 8px 12px;
+        width: 100%;
+        font-size: 11px;
+      }
+    }
+</style>
+  <body>
+    <!--Header-->
+    <header>
+      <div class="logo">
+        <span>RKEI</span><span>EDU</span>
+      </div>
+
+      <div class="list-links">    
+        <a href="#">Trang chủ</a>
+        <a href="#">Khóa học</a>
+        <a href="#" class="active">Khóa học của tôi</a>
+        <a href="#">Liên hệ</a>
+      </div>
+
+      <div class="infor">
+        <div class="image">
+          <img src="./avatar.jpg" alt="">
+        </div>
+        <div class="name">
+          <p>Nguyễn Văn A</p>
+        </div>
+      </div>
+    </header>
+
+    <!--BANNER-->
+    <section class="banner">
+      <div class="banner-1">
+        <div class="comment-banner">
+          <h2>Khóa Học Của Tôi</h2>
+          <p>Tiếp tục hành trình học tập và phát triển kỹ năng của bạn</p>
+        </div>
+      </div>
+    </section>
+
+    
+  </body>
+</html>
